@@ -1,0 +1,21 @@
+.git
+.gitignore
+.dockerignore
+docker/dev/Dockerfile
+docker/test/Dockerfile
+compose.*.yml
+runtime/*
+.idea/
+.vscode/
+.DS_Store
+/vendor
+
+# bootstrap/cache/*
+# *.md
+# *.log
+# tests/
+# storage/logs/*
+# public/uploads/*
+# .env
+# .env.local
+# node_modules/
